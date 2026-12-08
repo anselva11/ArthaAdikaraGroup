@@ -9,7 +9,7 @@ import { SUBSIDIARIES } from "@/data/subsidiaries";
 export const metadata: Metadata = {
   title: "Our Businesses",
   description:
-    "Explore Artha Adikara Group's five operating companies: Agrinusa Industries, Global Expor Indonesia, Hansai Shipping Line, Zhonglian Supply Indonesia, and Emerald Energies.",
+    "Explore Artha Adikara Group's six operating companies: Agrinusa Industries, Global Expor Indonesia, Hansai Shipping Line, Zhonglian Supply Indonesia, Freshway Supermarket, and Emerald Energies.",
 };
 
 export default function BusinessesPage() {
@@ -18,7 +18,7 @@ export default function BusinessesPage() {
       <PageHero
         eyebrow="Our Business Portfolio"
         title="Diversified Operating Companies Across Core Real-Economy Sectors"
-        subtitle="Artha Adikara Group serves as the central corporate portal connecting five specialized operating companies across agro-industrial manufacturing, international trade, maritime logistics, supply chain warehousing, and energy infrastructure."
+        subtitle="Artha Adikara Group serves as the central corporate portal connecting six specialized operating companies across agro-industrial manufacturing, international trade, maritime logistics, supply chain warehousing, modern retail, and energy infrastructure."
         breadcrumbLabel="Our Businesses"
       />
 
@@ -52,12 +52,9 @@ export default function BusinessesPage() {
             title="Operating Subsidiaries"
           />
 
-          <div className="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-8">
-            {SUBSIDIARIES.map((sub, idx) => (
-              <div
-                key={sub.id}
-                className={idx < 3 ? "lg:col-span-2 flex" : "lg:col-span-3 flex"}
-              >
+          <div className="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {SUBSIDIARIES.map((sub) => (
+              <div key={sub.id} className="flex">
                 <SubsidiaryCard subsidiary={sub} showFocusAreas={true} />
               </div>
             ))}
@@ -70,8 +67,8 @@ export default function BusinessesPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
             eyebrow="Group Ecosystem"
-            title="How Our Five Strategic Industries Complement One Another"
-            description="Agro-Industrial Manufacturing → International Trade → Shipping & Maritime → Warehousing & Distribution → Energy & Infrastructure."
+            title="How Our Six Strategic Industries Complement One Another"
+            description="Agro-Industrial Manufacturing → International Trade → Shipping & Maritime → Warehousing & Distribution → Modern Retail & Fresh Grocery → Energy & Infrastructure."
           />
 
           <div className="mt-10">

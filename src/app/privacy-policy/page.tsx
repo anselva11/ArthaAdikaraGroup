@@ -54,9 +54,10 @@ export default function PrivacyPolicyPage() {
             </h2>
             <p>
               This corporate portal links to the dedicated websites of Agrinusa
-              Industries, Global Expor Indonesia, Hansai Shipping Line, Emerald
-              Energies, and Zhonglian Supply Indonesia. Each external website
-              operates under its own privacy terms.
+              Industries, Global Expor Indonesia, Hansai Shipping Line,
+              Zhonglian Supply Indonesia, Freshway Supermarket, and Emerald
+              Energies. Each external website operates under its own privacy
+              terms.
             </p>
           </div>
 

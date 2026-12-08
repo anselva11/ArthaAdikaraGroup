@@ -159,18 +159,15 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
             eyebrow="Our Business Portfolio"
-            title="Five Operating Companies Across Strategic Industries"
-            description="Artha Adikara Group serves as the central holding portal connecting five independently operated subsidiaries in agro-industrial manufacturing, international trade, maritime shipping, supply chain warehousing, and energy infrastructure."
+            title="Six Operating Companies Across Strategic Industries"
+            description="Artha Adikara Group serves as the central holding portal connecting six independently operated subsidiaries in agro-industrial manufacturing, international trade, maritime shipping, supply chain warehousing, modern retail, and energy infrastructure."
             actionLabel="View Portfolio Overview"
             actionHref="/businesses"
           />
 
-          <StaggerContainer className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-6 lg:gap-8">
-            {SUBSIDIARIES.map((sub, idx) => (
-              <StaggerItem
-                key={sub.id}
-                className={idx < 3 ? "lg:col-span-2 flex" : "lg:col-span-3 flex"}
-              >
+          <StaggerContainer className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+            {SUBSIDIARIES.map((sub) => (
+              <StaggerItem key={sub.id} className="flex">
                 <SubsidiaryCard subsidiary={sub} />
               </StaggerItem>
             ))}
@@ -184,7 +181,7 @@ export default function HomePage() {
           <SectionHeader
             eyebrow="Group Ecosystem"
             title="Complementary Real-Economy Sectors"
-            description="From value-added agro-industrial processing and export commodities to ocean shipping, structured warehousing, and industrial power infrastructure, our operating businesses span five critical links of industrial commerce."
+            description="From value-added agro-industrial processing and export commodities to ocean shipping, structured warehousing, fresh retail, and industrial power infrastructure, our operating businesses span six critical links of industrial commerce."
           />
 
           <div className="mt-12">
@@ -309,9 +306,9 @@ export default function HomePage() {
               </h3>
               <p className="mt-2.5 text-sm sm:text-[15px] text-slate-300 leading-relaxed">
                 Explore our subsidiary directory or connect directly with our
-                five operating companies across agro-industrial manufacturing,
+                six operating companies across agro-industrial manufacturing,
                 international trade, maritime shipping, supply chain
-                warehousing, and energy infrastructure.
+                warehousing, modern retail, and energy infrastructure.
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-4 shrink-0">

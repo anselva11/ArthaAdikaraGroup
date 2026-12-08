@@ -35,7 +35,7 @@ export const LEADERSHIP_TIERS: { id: LeadershipTier; label: string; description:
     id: "subsidiary-leadership",
     label: "Subsidiary Leadership",
     description:
-      "Managing directors and executive leads guiding independent day-to-day operations across the five operating companies.",
+      "Managing directors and executive leads guiding independent day-to-day operations across the six operating companies.",
   },
 ];
 
@@ -137,6 +137,18 @@ export const EXECUTIVE_PROFILES: ExecutiveProfile[] = [
     initialsPlaceholder: "AI",
     mandatePlaceholder:
       "[Editable subsidiary mandate: Leads agro-industrial manufacturing operations, food-grade processing quality, and domestic/global B2B ingredient supply.]",
+    credentialsPlaceholder: "[Editable leadership background]",
+  },
+  {
+    id: "sub-lead-6",
+    tier: "subsidiary-leadership",
+    tierLabel: "Subsidiary Leadership",
+    positionTitle: "Director — Freshway Supermarket",
+    namePlaceholder: "[Subsidiary Leader Name — Editable]",
+    entity: "Freshway Supermarket",
+    initialsPlaceholder: "FS",
+    mandatePlaceholder:
+      "[Editable subsidiary mandate: Directs fresh grocery retail operations, farm-sourced procurement, cold-chain delivery, and customer experience.]",
     credentialsPlaceholder: "[Editable leadership background]",
   },
 ];

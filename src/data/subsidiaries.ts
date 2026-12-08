@@ -101,11 +101,32 @@ export const SUBSIDIARIES: Subsidiary[] = [
     governanceNote: "Independently managed operating subsidiary within the Artha Adikara Group portfolio.",
   },
   {
+    id: "freshway-supermarket",
+    name: "FRESHWAY SUPERMARKET",
+    shortName: "Freshway Supermarket",
+    industry: "Modern Retail & Fresh Grocery",
+    ecosystemStage: "05",
+    ecosystemRole: "Retail & Consumer Distribution",
+    website: "https://freshwaymarkets.vercel.app",
+    logoPath: "/images/logos/freshway-navy.png",
+    imagePath: "/images/sub-retail.jpg",
+    imageAlt: "Freshway Supermarket refrigerated fresh produce and grocery aisle",
+    tagline: "Premium Online Grocery & Farm-Fresh Delivery",
+    description:
+      "A modern fresh grocery and omnichannel retail enterprise offering farm-sourced vegetables, fruits, dairy, proteins, and daily household essentials with cold-chain packaging and scheduled urban delivery.",
+    keyFocusAreas: [
+      "Farm-sourced organic produce, dairy, meat & daily pantry essentials",
+      "Cold-chain insulated packaging & rapid urban grocery fulfillment",
+      "Omnichannel retail distribution connecting producers to households",
+    ],
+    governanceNote: "Independently managed operating subsidiary within the Artha Adikara Group portfolio.",
+  },
+  {
     id: "emerald-energies",
     name: "EMERALD ENERGIES",
     shortName: "Emerald Energies",
     industry: "Energy & Infrastructure",
-    ecosystemStage: "05",
+    ecosystemStage: "06",
     ecosystemRole: "Energy & Infrastructure",
     website: "https://emeraldenergies.vercel.app",
     logoPath: "/images/logos/emerald-navy.png",
@@ -131,7 +152,7 @@ export const ECOSYSTEM_FLOW = [
     website: "https://agrinusaindustri.vercel.app",
     summary:
       "Converts Indonesian agricultural harvests into standardized, food-grade industrial ingredients.",
-    complementaryLink: "Produces export-ready industrial commodities for global markets.",
+    complementaryLink: "Produces export-ready and retail-ready commodities.",
   },
   {
     step: "02",
@@ -158,10 +179,19 @@ export const ECOSYSTEM_FLOW = [
     website: "https://zhongliansupplyindonesia.vercel.app",
     summary:
       "Provides industrial dry and temperature-controlled warehousing for structured inventory staging.",
-    complementaryLink: "Operates industrial facilities reliant on dependable power infrastructure.",
+    complementaryLink: "Supports downstream cold-chain and retail replenishment.",
   },
   {
     step: "05",
+    sector: "Modern Retail & Fresh Grocery",
+    company: "FRESHWAY SUPERMARKET",
+    website: "https://freshwaymarkets.vercel.app",
+    summary:
+      "Delivers farm-fresh produce, organic food staples, and daily essentials directly to consumers.",
+    complementaryLink: "Completes downstream distribution with cold-chain reliability.",
+  },
+  {
+    step: "06",
     sector: "Energy & Infrastructure",
     company: "EMERALD ENERGIES",
     website: "https://emeraldenergies.vercel.app",

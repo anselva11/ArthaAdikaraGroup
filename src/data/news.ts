@@ -35,10 +35,10 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     readTime: "3 min read",
     isEditableTemplate: true,
     summary:
-      "The Group unveils a unified corporate holding platform connecting stakeholders to its five operating subsidiaries across agro-industry, trade, maritime shipping, energy infrastructure, and supply chain warehousing.",
+      "The Group unveils a unified corporate holding platform connecting stakeholders to its six operating subsidiaries across agro-industry, trade, maritime shipping, supply chain warehousing, modern retail, and energy infrastructure.",
     content: [
       "Artha Adikara Group has established a centralized digital corporate portal designed to communicate the Group's long-term holding philosophy, governance framework, and portfolio architecture.",
-      "Rather than replacing the dedicated platforms of its operating companies, the Group portal functions as an institutional gateway linking institutional partners, prospective clients, and stakeholders to Agrinusa Industries, Global Expor Indonesia, Hansai Shipping Line, Emerald Energies, and Zhonglian Supply Indonesia.",
+      "Rather than replacing the dedicated platforms of its operating companies, the Group portal functions as an institutional gateway linking institutional partners, prospective clients, and stakeholders to Agrinusa Industries, Global Expor Indonesia, Hansai Shipping Line, Zhonglian Supply Indonesia, Freshway Supermarket, and Emerald Energies.",
       "This CMS-ready newsroom section can be updated directly from src/data/news.ts or connected to a headless CMS endpoint without structural code changes.",
     ],
   },
@@ -76,7 +76,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
   },
   {
     slug: "portfolio-governance-and-subsidiary-stewardship-milestone",
-    title: "Formalizing Group Governance Standards Across Five Strategic Sectors",
+    title: "Formalizing Group Governance Standards Across Six Strategic Sectors",
     category: "Company Milestones",
     publishedLabel: "[Corporate Milestone — Editable Date]",
     entity: "Artha Adikara Group",
@@ -101,8 +101,8 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     summary:
       "Why Indonesia's industrial competitiveness increasingly depends on dependable export supply chains, maritime connectivity, modern warehousing, and resilient power systems.",
     content: [
-      "Indonesia's position as an archipelagic economy and global commodity producer creates structural demand across five interconnected sectors: agro-industrial processing, export-grade sourcing, ocean shipping, industrial warehousing, and reliable electrical infrastructure.",
-      "Agrinusa Industries, Global Expor Indonesia, Hansai Shipping Line, Zhonglian Supply Indonesia, and Emerald Energies each operate as independent specialists in their respective domains while collectively reflecting the core physical pillars of real-economy commerce.",
+      "Indonesia's position as an archipelagic economy and global commodity producer creates structural demand across six interconnected sectors: agro-industrial processing, export-grade sourcing, ocean shipping, industrial warehousing, modern fresh retail, and reliable electrical infrastructure.",
+      "Agrinusa Industries, Global Expor Indonesia, Hansai Shipping Line, Zhonglian Supply Indonesia, Freshway Supermarket, and Emerald Energies each operate as independent specialists in their respective domains while collectively reflecting the core physical pillars of real-economy commerce.",
       "[Editable CMS body paragraph: Expand with market commentary, executive op-eds, or sector research notes.]",
     ],
   },
