@@ -17,11 +17,32 @@ export interface Subsidiary {
 
 export const SUBSIDIARIES: Subsidiary[] = [
   {
+    id: "agrinusa-industries",
+    name: "AGRINUSA INDUSTRIES",
+    shortName: "Agrinusa Industries",
+    industry: "Agro-Industrial Manufacturing",
+    ecosystemStage: "01",
+    ecosystemRole: "Agro-Industrial Processing",
+    website: "https://agrinusaindustri.vercel.app",
+    logoPath: "/images/logos/agrinusa-navy.png",
+    imagePath: "/images/sub-agro.jpg",
+    imageAlt: "PT Agrinusa Industri Indonesia agro-industrial manufacturing plant",
+    tagline: "Connecting Indonesian Agro-Resources with Global Demand",
+    description:
+      "An Indonesian agro-industrial manufacturing enterprise (PT Agrinusa Industri Indonesia) transforming domestic agricultural resources into standardized, high-value industrial ingredients for domestic and global B2B markets.",
+    keyFocusAreas: [
+      "Value-added agricultural commodity & coconut derivative processing",
+      "Sanitary stainless steel food-grade manufacturing & quality assurance",
+      "Traceable Indonesian smallholder sourcing & B2B industrial supply",
+    ],
+    governanceNote: "Independently managed operating subsidiary within the Artha Adikara Group portfolio.",
+  },
+  {
     id: "global-expor-indonesia",
     name: "GLOBAL EXPOR INDONESIA",
     shortName: "Global Expor Indonesia",
     industry: "International Trade & Export",
-    ecosystemStage: "01",
+    ecosystemStage: "02",
     ecosystemRole: "International Trade",
     website: "https://globalexporindonesia.com",
     logoPath: "/images/logos/global-expor-navy.png",
@@ -42,7 +63,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     name: "HANSAI SHIPPING LINE",
     shortName: "Hansai Shipping Line",
     industry: "Maritime, Shipping & Logistics",
-    ecosystemStage: "02",
+    ecosystemStage: "03",
     ecosystemRole: "Shipping & Maritime",
     website: "https://hansaishippingline.vercel.app",
     logoPath: "/images/logos/hansai-navy.png",
@@ -63,7 +84,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     name: "ZHONGLIAN SUPPLY INDONESIA",
     shortName: "Zhonglian Supply Indonesia",
     industry: "Supply Chain, Warehousing & Distribution",
-    ecosystemStage: "03",
+    ecosystemStage: "04",
     ecosystemRole: "Warehousing & Distribution",
     website: "https://zhongliansupplyindonesia.vercel.app",
     logoPath: "/images/logos/zhonglian-navy.png",
@@ -84,7 +105,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     name: "EMERALD ENERGIES",
     shortName: "Emerald Energies",
     industry: "Energy & Infrastructure",
-    ecosystemStage: "04",
+    ecosystemStage: "05",
     ecosystemRole: "Energy & Infrastructure",
     website: "https://emeraldenergies.vercel.app",
     logoPath: "/images/logos/emerald-navy.png",
@@ -105,6 +126,15 @@ export const SUBSIDIARIES: Subsidiary[] = [
 export const ECOSYSTEM_FLOW = [
   {
     step: "01",
+    sector: "Agro-Industrial Manufacturing",
+    company: "AGRINUSA INDUSTRIES",
+    website: "https://agrinusaindustri.vercel.app",
+    summary:
+      "Converts Indonesian agricultural harvests into standardized, food-grade industrial ingredients.",
+    complementaryLink: "Produces export-ready industrial commodities for global markets.",
+  },
+  {
+    step: "02",
     sector: "International Trade",
     company: "GLOBAL EXPOR INDONESIA",
     website: "https://globalexporindonesia.com",
@@ -113,7 +143,7 @@ export const ECOSYSTEM_FLOW = [
     complementaryLink: "Generates cross-border cargo flows suited for maritime carriage.",
   },
   {
-    step: "02",
+    step: "03",
     sector: "Shipping & Maritime",
     company: "HANSAI SHIPPING LINE",
     website: "https://hansaishippingline.vercel.app",
@@ -122,7 +152,7 @@ export const ECOSYSTEM_FLOW = [
     complementaryLink: "Connects port gateways with inland storage and distribution hubs.",
   },
   {
-    step: "03",
+    step: "04",
     sector: "Warehousing & Distribution",
     company: "ZHONGLIAN SUPPLY INDONESIA",
     website: "https://zhongliansupplyindonesia.vercel.app",
@@ -131,7 +161,7 @@ export const ECOSYSTEM_FLOW = [
     complementaryLink: "Operates industrial facilities reliant on dependable power infrastructure.",
   },
   {
-    step: "04",
+    step: "05",
     sector: "Energy & Infrastructure",
     company: "EMERALD ENERGIES",
     website: "https://emeraldenergies.vercel.app",

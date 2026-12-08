@@ -53,10 +53,10 @@ export default function PrivacyPolicyPage() {
               3. External Subsidiary Websites
             </h2>
             <p>
-              This corporate portal links to the dedicated websites of Global
-              Expor Indonesia, Hansai Shipping Line, Emerald Energies, and
-              Zhonglian Supply Indonesia. Each external website operates under
-              its own privacy terms.
+              This corporate portal links to the dedicated websites of Agrinusa
+              Industries, Global Expor Indonesia, Hansai Shipping Line, Emerald
+              Energies, and Zhonglian Supply Indonesia. Each external website
+              operates under its own privacy terms.
             </p>
           </div>
 

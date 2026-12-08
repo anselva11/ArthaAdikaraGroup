@@ -35,7 +35,7 @@ export const LEADERSHIP_TIERS: { id: LeadershipTier; label: string; description:
     id: "subsidiary-leadership",
     label: "Subsidiary Leadership",
     description:
-      "Managing directors and executive leads guiding independent day-to-day operations across the four operating companies.",
+      "Managing directors and executive leads guiding independent day-to-day operations across the five operating companies.",
   },
 ];
 
@@ -125,6 +125,18 @@ export const EXECUTIVE_PROFILES: ExecutiveProfile[] = [
     initialsPlaceholder: "ZL",
     mandatePlaceholder:
       "[Editable subsidiary mandate: Oversees industrial warehousing facilities, cold and dry storage operations, and B2B distribution services.]",
+    credentialsPlaceholder: "[Editable leadership background]",
+  },
+  {
+    id: "sub-lead-5",
+    tier: "subsidiary-leadership",
+    tierLabel: "Subsidiary Leadership",
+    positionTitle: "Director — Agrinusa Industries",
+    namePlaceholder: "[Subsidiary Leader Name — Editable]",
+    entity: "PT Agrinusa Industri Indonesia",
+    initialsPlaceholder: "AI",
+    mandatePlaceholder:
+      "[Editable subsidiary mandate: Leads agro-industrial manufacturing operations, food-grade processing quality, and domestic/global B2B ingredient supply.]",
     credentialsPlaceholder: "[Editable leadership background]",
   },
 ];

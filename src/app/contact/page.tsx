@@ -15,7 +15,7 @@ export default function ContactPage() {
       <PageHero
         eyebrow="Contact"
         title="Subsidiary Directory & Corporate Gateway"
-        subtitle="Connect directly with Artha Adikara Group's four operating companies via their official platforms."
+        subtitle="Connect directly with Artha Adikara Group's five operating companies via their official platforms."
         breadcrumbLabel="Contact"
       />
 
@@ -35,7 +35,7 @@ export default function ContactPage() {
             </p>
           </div>
 
-          <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5">
             {SUBSIDIARIES.map((sub) => (
               <a
                 key={sub.id}

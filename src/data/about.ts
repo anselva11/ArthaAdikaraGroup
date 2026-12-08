@@ -3,7 +3,7 @@ export const ABOUT_DATA = {
     eyebrow: "Corporate Overview",
     headline: "Stewardship Across Indonesia's Strategic Real-Economy Sectors",
     paragraphs: [
-      "Artha Adikara Group is an Indonesian family-owned diversified business holding company established to build enduring enterprises across foundational industries: international trade, maritime shipping, supply chain warehousing, and energy infrastructure.",
+      "Artha Adikara Group is an Indonesian family-owned diversified business holding company established to build enduring enterprises across foundational industries: agro-industrial manufacturing, international trade, maritime shipping, supply chain warehousing, and energy infrastructure.",
       "Guided by disciplined capital stewardship and generational continuity, the Group serves as the central institutional anchor for its operating companies—supporting sound governance, strategic partnerships, and measured national expansion without compromising the operational focus of each subsidiary.",
     ],
   },

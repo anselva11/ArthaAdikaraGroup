@@ -19,13 +19,13 @@ export function EcosystemDiagram() {
             </h3>
           </div>
           <span className="inline-flex items-center px-3 py-1.5 text-xs font-medium bg-[#102B4C] border border-[#2F5F91]/50 text-slate-200 rounded-sm self-start md:self-auto">
-            Four Independent Operating Pillars
+            Five Independent Operating Pillars
           </span>
         </div>
       </FadeIn>
 
       {/* Visual Directional Ecosystem Flow */}
-      <div className="grid grid-cols-1 lg:grid-cols-4 gap-4 lg:gap-3 items-stretch">
+      <div className="grid grid-cols-1 lg:grid-cols-5 gap-4 lg:gap-3 items-stretch">
         {ECOSYSTEM_FLOW.map((node, idx) => {
           const isLast = idx === ECOSYSTEM_FLOW.length - 1;
           return (
@@ -104,11 +104,11 @@ export function EcosystemDiagram() {
           <strong className="text-[#0B1F3A] font-semibold">
             Operational Independence Notice:
           </strong>{" "}
-          This diagram illustrates how the Group&apos;s four strategic industry
-          verticals complement one another across the broader trade, maritime,
-          warehousing, and energy landscape. Each subsidiary operates as an
-          independent corporate entity with dedicated commercial engagements and
-          governance.
+          This diagram illustrates how the Group&apos;s five strategic industry
+          verticals complement one another across the broader agro-industrial,
+          trade, maritime, warehousing, and energy landscape. Each subsidiary
+          operates as an independent corporate entity with dedicated commercial
+          engagements and governance.
         </p>
       </div>
     </div>

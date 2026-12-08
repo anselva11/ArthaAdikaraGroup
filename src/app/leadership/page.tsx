@@ -17,7 +17,7 @@ export default function LeadershipPage() {
       <PageHero
         eyebrow="Leadership & Management"
         title="Executive Stewardship & Subsidiary Leadership Structure"
-        subtitle="Structured governance linking holding-level executive oversight with dedicated leadership across our four operating subsidiaries."
+        subtitle="Structured governance linking holding-level executive oversight with dedicated leadership across our five operating subsidiaries."
         breadcrumbLabel="Leadership"
       />
 
