@@ -172,13 +172,19 @@ export default function AboutPage() {
             ))}
           </div>
 
-          <div className="mt-12 flex justify-start">
+          <div className="mt-12 flex flex-wrap gap-4 justify-start">
             <Link
-              href="/governance"
+              href="/roadmap"
               className="inline-flex items-center gap-2 px-5 py-3 text-xs font-semibold uppercase tracking-wider bg-[#0B1F3A] text-white rounded-sm hover:bg-[#173B65] transition-colors"
             >
-              <span>Review Corporate Governance</span>
+              <span>Vision &amp; Growth Roadmap (2026–2036)</span>
               <ArrowRight className="w-4 h-4" />
+            </Link>
+            <Link
+              href="/governance"
+              className="inline-flex items-center gap-2 px-5 py-3 text-xs font-semibold uppercase tracking-wider border border-[#E2E8F0] text-[#0B1F3A] rounded-sm hover:border-[#2F5F91] transition-colors"
+            >
+              <span>Review Corporate Governance</span>
             </Link>
           </div>
         </div>

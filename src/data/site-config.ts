@@ -30,6 +30,7 @@ export const NAVIGATION_ITEMS: NavItem[] = [
   { label: "About Us", href: "/about" },
   { label: "Our Businesses", href: "/businesses" },
   { label: "Investments", href: "/investments" },
+  { label: "Vision & Growth", href: "/roadmap" },
   { label: "Leadership", href: "/leadership" },
   { label: "Corporate Governance", href: "/governance" },
   { label: "News", href: "/news" },
