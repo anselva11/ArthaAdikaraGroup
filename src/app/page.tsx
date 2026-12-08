@@ -7,6 +7,7 @@ import {
   Mail,
   ShieldCheck,
   Target,
+  TrendingUp,
 } from "lucide-react";
 import { FadeIn, StaggerContainer, StaggerItem } from "@/components/MotionPrimitives";
 import { SectionHeader } from "@/components/SectionHeader";
@@ -17,6 +18,7 @@ import { SUBSIDIARIES } from "@/data/subsidiaries";
 import { ABOUT_DATA } from "@/data/about";
 import { GOVERNANCE_PILLARS } from "@/data/governance";
 import { NEWS_ARTICLES } from "@/data/news";
+import { PUBLIC_EQUITY_HOLDINGS } from "@/data/investments";
 
 export default function HomePage() {
   const featuredNews = NEWS_ARTICLES.slice(0, 3);
@@ -186,6 +188,52 @@ export default function HomePage() {
 
           <div className="mt-12">
             <EcosystemDiagram />
+          </div>
+        </div>
+      </section>
+
+      {/* 4B. STRATEGIC PUBLIC EQUITY INVESTMENTS */}
+      <section className="bg-[#F1F5F9] py-16 sm:py-20 border-b border-[#E2E8F0]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <SectionHeader
+            eyebrow="Strategic Investments"
+            title="Public Equity Positions on the Indonesia Stock Exchange"
+            description="Complementing our operating subsidiaries, Artha Adikara Group holds strategic equity investments in listed Indonesian infrastructure and energy companies."
+            actionLabel="Explore Investments"
+            actionHref="/investments"
+          />
+
+          <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {PUBLIC_EQUITY_HOLDINGS.map((holding) => (
+              <Link
+                key={holding.ticker}
+                href="/investments"
+                className="group bg-white border border-[#E2E8F0] rounded-sm p-6 flex flex-col justify-between gap-4 hover:border-[#2F5F91] transition-colors"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="px-2.5 py-1 font-mono text-sm font-bold tracking-wider bg-[#0B1F3A] text-white rounded-sm">
+                      {holding.ticker}
+                    </span>
+                    <span className="inline-flex items-center gap-1 text-[10.5px] font-semibold uppercase tracking-wider text-[#2F5F91]">
+                      <TrendingUp className="w-3 h-3" />
+                      <span>{holding.sector}</span>
+                    </span>
+                  </div>
+                  <h3 className="mt-4 font-display text-base font-semibold text-[#0B1F3A] group-hover:text-[#173B65] transition-colors">
+                    {holding.companyName}
+                  </h3>
+                  <p className="mt-1.5 text-xs text-[#64748B]">
+                    {holding.subsector}
+                  </p>
+                </div>
+
+                <div className="pt-3 border-t border-[#F1F5F9] flex items-center justify-between text-xs font-semibold text-[#173B65]">
+                  <span>IDX: {holding.ticker}</span>
+                  <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
+                </div>
+              </Link>
+            ))}
           </div>
         </div>
       </section>
