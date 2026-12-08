@@ -13,6 +13,7 @@ import { FadeIn, StaggerContainer, StaggerItem } from "@/components/MotionPrimit
 import { SectionHeader } from "@/components/SectionHeader";
 import { SubsidiaryCard } from "@/components/SubsidiaryCard";
 import { EcosystemDiagram } from "@/components/EcosystemDiagram";
+import { FinancialReportCard } from "@/components/FinancialReportCard";
 import { SITE_CONFIG } from "@/data/site-config";
 import { SUBSIDIARIES } from "@/data/subsidiaries";
 import { ABOUT_DATA } from "@/data/about";
@@ -234,6 +235,9 @@ export default function HomePage() {
                 </div>
               </Link>
             ))}
+          </div>
+          <div className="mt-10">
+            <FinancialReportCard variant="navy" />
           </div>
         </div>
       </section>

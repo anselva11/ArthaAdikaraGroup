@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowRight, CheckCircle2, ShieldCheck } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
 import { SectionHeader } from "@/components/SectionHeader";
+import { FinancialReportCard } from "@/components/FinancialReportCard";
 import { GOVERNANCE_PILLARS } from "@/data/governance";
 
 export const metadata: Metadata = {
@@ -71,8 +72,20 @@ export default function GovernancePage() {
         </div>
       </section>
 
+      {/* Financial Report & Disclosures */}
+      <section className="bg-[#F1F5F9] py-14 border-b border-[#E2E8F0]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+          <SectionHeader
+            eyebrow="Financial Disclosures"
+            title="Downloadable Financial & Portfolio Report"
+            description="Access the official downloadable PDF statement of Artha Adikara Group's 2026 portfolio allocation."
+          />
+          <FinancialReportCard variant="navy" />
+        </div>
+      </section>
+
       {/* Governance Contact CTA */}
-      <section className="bg-[#F1F5F9] py-16">
+      <section className="bg-white py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
           <div className="max-w-2xl">
             <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#2F5F91]">

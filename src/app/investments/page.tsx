@@ -4,6 +4,7 @@ import { PageHero } from "@/components/PageHero";
 import { SectionHeader } from "@/components/SectionHeader";
 import { Portfolio3DChart } from "@/components/Portfolio3DChart";
 import { InvestmentsGridClient } from "@/components/InvestmentsGridClient";
+import { FinancialReportCard } from "@/components/FinancialReportCard";
 import { INVESTMENT_PHILOSOPHY } from "@/data/investments";
 
 export const metadata: Metadata = {
@@ -32,6 +33,10 @@ export default function InvestmentsPage() {
           />
 
           <Portfolio3DChart />
+
+          <div className="pt-2">
+            <FinancialReportCard variant="navy" />
+          </div>
         </div>
       </section>
 
