@@ -10,7 +10,7 @@ import { INVESTMENT_PHILOSOPHY } from "@/data/investments";
 export const metadata: Metadata = {
   title: "Investments",
   description:
-    "3D investment portfolio allocation and strategic holdings of Artha Adikara Group across operating subsidiaries and IDX public equities: ADHI, BREN, BUMI, and DEWA.",
+    "3D investment portfolio and subsidiary ownership overview of Artha Adikara Group across six private operating companies and IDX public equities: ADHI, BREN, BUMI, and DEWA.",
 };
 
 export default function InvestmentsPage() {
@@ -18,18 +18,18 @@ export default function InvestmentsPage() {
     <>
       <PageHero
         eyebrow="Strategic Capital & Equity Portfolio"
-        title="Portfolio Allocation & Public Market Investments"
-        subtitle="Artha Adikara Group allocates holding capital across six operating subsidiaries (77%) and selected listed Indonesian infrastructure and energy equities (23%)."
+        title="Subsidiary Ownership & Public Market Investments"
+        subtitle="Artha Adikara Group maintains majority ownership stakes across six operating subsidiaries alongside a 23.00% public equity portfolio across listed Indonesian infrastructure and energy issuers."
         breadcrumbLabel="Investments"
       />
 
-      {/* Interactive 3D Portfolio Allocation Diagram */}
+      {/* Interactive 3D Portfolio Allocation Diagram & Downloadable 2026 PDF */}
       <section className="bg-white py-16 sm:py-20 border-b border-[#E2E8F0]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <SectionHeader
             eyebrow="Portfolio Allocation Diagram"
-            title="3D Holding & Equity Allocation Overview"
-            description="23% allocated across four IDX-listed equities (ADHI 7%, DEWA 6%, BREN 5%, BUMI 5%), with the remaining 77% divided equally across our six operating subsidiaries (12.83% each)."
+            title="3D Ownership & Equity Allocation Overview"
+            description="Subsidiary equity stakes (Hansai Shipping Line 90%, PT Global Expor Indonesia 80%, Emerald Energies 80%, Agrinusa Industries 80%, Zhonglian Supply 75%, FreshMarket 65%) and IDX Public Equities (ADHI 7%, DEWA 6%, BREN 5%, BUMI 5%)."
           />
 
           <Portfolio3DChart />
@@ -45,7 +45,7 @@ export default function InvestmentsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <SectionHeader
             eyebrow="Indonesia Stock Exchange (IDX)"
-            title="Public Equity Positions"
+            title="Public Equity Positions (23.00%)"
             description="Listed Indonesian equities held within the Group's strategic investment portfolio across infrastructure and energy sectors."
           />
 
@@ -95,13 +95,14 @@ export default function InvestmentsPage() {
               <strong className="text-[#0B1F3A] font-semibold">
                 Portfolio Disclosure Notice:
               </strong>{" "}
-              The listed companies displayed above (IDX: ADHI 7%, DEWA 6%, BREN
-              5%, and BUMI 5%) represent public-market equity allocations and are
-              independent public companies—not operating subsidiaries managed by
-              Artha Adikara Group. The remaining 77% allocation is distributed
-              equally across Agrinusa Industries, Global Expor Indonesia, Hansai
-              Shipping Line, Zhonglian Supply Indonesia, Freshway Supermarket,
-              and Emerald Energies (77% ÷ 6 ≈ 12.83% per entity).
+              Subsidiaries &amp; Private Equity figures reflect Artha Adikara
+              Group&apos;s equity ownership stakes in each operating company
+              (Hansai Shipping Line 90.00%, PT Global Expor Indonesia 80.00%,
+              Emerald Energies 80.00%, Agrinusa Industries 80.00%, Zhonglian
+              Supply 75.00%, and FreshMarket 65.00%). Public Equities (IDX: ADHI
+              7.00%, DEWA 6.00%, BREN 5.00%, and BUMI 5.00%, subtotal 23.00%)
+              are independent listed companies and not operating subsidiaries
+              managed by the Group.
             </p>
           </div>
         </div>

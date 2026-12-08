@@ -44,7 +44,7 @@ export function FinancialReportCard({
                 isNavy ? "text-slate-300" : "text-[#64748B]"
               }`}
             >
-              PDF · 136 KB
+              PDF · 125 KB
             </span>
           </div>
 
@@ -62,17 +62,19 @@ export function FinancialReportCard({
               isNavy ? "text-slate-300" : "text-[#64748B]"
             }`}
           >
-            Official 2026 report detailing the Group&apos;s Private Equity
-            subsidiary allocation (77.00%) and IDX Public Equities portfolio
-            (23.00% across ADHI, DEWA, BREN, and BUMI).
+            Official 2026 report detailing Subsidiaries &amp; Private Equity
+            ownership (Hansai Shipping Line 90%, Global Expor Indonesia 80%,
+            Emerald Energies 80%, Agrinusa Industries 80%, Zhonglian Supply
+            75%, FreshMarket 65%) and IDX Public Equities (23.00% across ADHI,
+            DEWA, BREN, and BUMI).
           </p>
         </div>
       </div>
 
       <div className="shrink-0">
         <a
-          href="/documents/laporan1.pdf"
-          download="PT-Artha-Adikara-Group-Laporan-Keuangan-2026.pdf"
+          href="/documents/laporan-2026.pdf"
+          download="PT-Artha-Adikara-Group-Laporan-2026.pdf"
           className={`inline-flex items-center gap-2.5 px-6 py-3.5 text-xs font-semibold uppercase tracking-wider rounded-sm transition-colors ${
             isNavy
               ? "bg-white text-[#0B1F3A] hover:bg-[#F1F5F9]"
