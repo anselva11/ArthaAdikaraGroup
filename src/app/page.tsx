@@ -229,7 +229,7 @@ export default function HomePage() {
                 </div>
 
                 <div className="pt-3 border-t border-[#F1F5F9] flex items-center justify-between text-xs font-semibold text-[#173B65]">
-                  <span>IDX: {holding.ticker}</span>
+                  <span>IDX: {holding.ticker} · {holding.allocationPercent}%</span>
                   <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
                 </div>
               </Link>

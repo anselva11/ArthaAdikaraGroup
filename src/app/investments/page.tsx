@@ -2,13 +2,14 @@ import type { Metadata } from "next";
 import { Info, Landmark } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
 import { SectionHeader } from "@/components/SectionHeader";
+import { Portfolio3DChart } from "@/components/Portfolio3DChart";
 import { InvestmentsGridClient } from "@/components/InvestmentsGridClient";
 import { INVESTMENT_PHILOSOPHY } from "@/data/investments";
 
 export const metadata: Metadata = {
   title: "Investments",
   description:
-    "Strategic public equity investments of Artha Adikara Group across Indonesian infrastructure and energy issuers: ADHI, BREN, BUMI, and DEWA.",
+    "3D investment portfolio allocation and strategic holdings of Artha Adikara Group across operating subsidiaries and IDX public equities: ADHI, BREN, BUMI, and DEWA.",
 };
 
 export default function InvestmentsPage() {
@@ -16,10 +17,36 @@ export default function InvestmentsPage() {
     <>
       <PageHero
         eyebrow="Strategic Capital & Equity Portfolio"
-        title="Public Market Investments in Indonesia's Real Economy"
-        subtitle="Alongside our operating subsidiaries, Artha Adikara Group allocates long-term holding capital into listed Indonesian infrastructure and energy enterprises."
+        title="Portfolio Allocation & Public Market Investments"
+        subtitle="Artha Adikara Group allocates holding capital across six operating subsidiaries (77%) and selected listed Indonesian infrastructure and energy equities (23%)."
         breadcrumbLabel="Investments"
       />
+
+      {/* Interactive 3D Portfolio Allocation Diagram */}
+      <section className="bg-white py-16 sm:py-20 border-b border-[#E2E8F0]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+          <SectionHeader
+            eyebrow="Portfolio Allocation Diagram"
+            title="3D Holding & Equity Allocation Overview"
+            description="23% allocated across four IDX-listed equities (ADHI 7%, DEWA 6%, BREN 5%, BUMI 5%), with the remaining 77% divided equally across our six operating subsidiaries (12.83% each)."
+          />
+
+          <Portfolio3DChart />
+        </div>
+      </section>
+
+      {/* Active Equity Positions: ADHI, DEWA, BREN, BUMI */}
+      <section className="bg-[#F1F5F9] py-16 sm:py-20 border-b border-[#E2E8F0]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+          <SectionHeader
+            eyebrow="Indonesia Stock Exchange (IDX)"
+            title="Public Equity Positions"
+            description="Listed Indonesian equities held within the Group's strategic investment portfolio across infrastructure and energy sectors."
+          />
+
+          <InvestmentsGridClient />
+        </div>
+      </section>
 
       {/* Investment Philosophy */}
       <section className="bg-white py-16 border-b border-[#E2E8F0]">
@@ -54,19 +81,6 @@ export default function InvestmentsPage() {
         </div>
       </section>
 
-      {/* Active Equity Positions: ADHI, BREN, BUMI, DEWA */}
-      <section className="bg-[#F1F5F9] py-16 sm:py-20 border-b border-[#E2E8F0]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-          <SectionHeader
-            eyebrow="Indonesia Stock Exchange (IDX)"
-            title="Public Equity Positions"
-            description="Selected listed Indonesian equities held within the Group's strategic investment portfolio across infrastructure and energy sectors."
-          />
-
-          <InvestmentsGridClient />
-        </div>
-      </section>
-
       {/* Transparency & Governance Distinction Notice */}
       <section className="bg-white py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -76,12 +90,13 @@ export default function InvestmentsPage() {
               <strong className="text-[#0B1F3A] font-semibold">
                 Portfolio Disclosure Notice:
               </strong>{" "}
-              The listed companies displayed above (IDX: ADHI, BREN, BUMI, and
-              DEWA) represent public-market equity investments held by the Group
-              and are independent public companies—not operating subsidiaries
-              managed by Artha Adikara Group. Position sizes, acquisition
-              tranches, and valuation figures are intentionally omitted from
-              public disclosure unless formally published.
+              The listed companies displayed above (IDX: ADHI 7%, DEWA 6%, BREN
+              5%, and BUMI 5%) represent public-market equity allocations and are
+              independent public companies—not operating subsidiaries managed by
+              Artha Adikara Group. The remaining 77% allocation is distributed
+              equally across Agrinusa Industries, Global Expor Indonesia, Hansai
+              Shipping Line, Zhonglian Supply Indonesia, Freshway Supermarket,
+              and Emerald Energies (77% ÷ 6 ≈ 12.83% per entity).
             </p>
           </div>
         </div>
