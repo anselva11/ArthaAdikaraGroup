@@ -47,7 +47,7 @@ export function SiteHeader() {
                   key={item.href}
                   href={item.href}
                   aria-current={active ? "page" : undefined}
-                  className={`relative px-2 py-2 text-[12.5px] font-medium tracking-[-0.01em] whitespace-nowrap transition-colors ${
+                  className={`relative px-1.5 2xl:px-2.5 py-2 text-[12px] 2xl:text-[13px] font-medium tracking-[-0.01em] whitespace-nowrap transition-colors ${
                     active
                       ? "text-[#0B1F3A] font-semibold"
                       : "text-[#64748B] hover:text-[#0B1F3A]"
@@ -57,7 +57,7 @@ export function SiteHeader() {
                   {active && (
                     <span
                       aria-hidden="true"
-                      className="absolute left-2 right-2 -bottom-[22px] h-[2px] bg-[#0B1F3A]"
+                      className="absolute left-1.5 right-1.5 2xl:left-2.5 2xl:right-2.5 -bottom-[22px] h-[2px] bg-[#0B1F3A]"
                     />
                   )}
                 </Link>

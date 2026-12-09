@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/partner-with-us",
     "/leadership",
     "/governance",
+    "/social-impact",
     "/news",
     "/contact",
     "/privacy-policy",

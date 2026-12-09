@@ -34,6 +34,7 @@ export const NAVIGATION_ITEMS: NavItem[] = [
   { label: "Partner With Us", href: "/partner-with-us" },
   { label: "Leadership", href: "/leadership" },
   { label: "Corporate Governance", href: "/governance" },
+  { label: "Social & Events", href: "/social-impact" },
   { label: "News", href: "/news" },
   { label: "Contact", href: "/contact" },
 ];
