@@ -77,8 +77,8 @@ export default function GovernancePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <SectionHeader
             eyebrow="Financial Disclosures"
-            title="Downloadable Financial & Portfolio Report"
-            description="Access the official downloadable PDF statement of Artha Adikara Group's 2026 portfolio allocation."
+            title="Downloadable Financial Reports & Plans"
+            description="Access the official downloadable PDF statements of Artha Adikara Group's 2026 Portfolio Allocation Report and 2027 Annual Budget Plan (RKAP)."
           />
           <FinancialReportCard variant="navy" />
         </div>
