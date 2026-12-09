@@ -20,18 +20,22 @@ export function ExecutiveProfileCard({
       {/* Portrait Image or Neutral Corporate Silhouette Placeholder */}
       {profile.photoPath ? (
         <div
-          className={`relative bg-[#F1F5F9] overflow-hidden border-b lg:border-b-0 ${
+          className={`relative bg-white overflow-hidden border-b lg:border-b-0 ${
             featured
               ? "w-full aspect-[7/8] lg:w-[320px] lg:shrink-0 lg:border-r border-[#E2E8F0]"
-              : "h-64 border-b border-[#E2E8F0]"
+              : "w-full aspect-[7/8] border-b border-[#E2E8F0]"
           }`}
         >
           <Image
             src={profile.photoPath}
             alt={profile.photoAlt ?? profile.namePlaceholder}
             fill
-            sizes={featured ? "(max-width: 1024px) 100vw, 320px" : "400px"}
-            className="object-cover object-center"
+            sizes={
+              featured
+                ? "(max-width: 1024px) 100vw, 320px"
+                : "(max-width: 768px) 100vw, 560px"
+            }
+            className="object-contain object-center"
             priority={featured}
           />
         </div>
