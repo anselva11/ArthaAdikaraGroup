@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/businesses",
     "/investments",
     "/roadmap",
+    "/partner-with-us",
     "/leadership",
     "/governance",
     "/news",
