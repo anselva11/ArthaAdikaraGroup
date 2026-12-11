@@ -31,14 +31,14 @@ export default function HomePage() {
         <div className="absolute inset-0">
           <Image
             src="/images/hero-corporate.jpg"
-            alt="International maritime port terminal and industrial logistics infrastructure"
+            alt="Artha Adikara Group corporate headquarters complex"
             fill
             priority
             sizes="100vw"
-            className="object-cover object-center opacity-50"
+            className="object-cover object-center opacity-95"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0B1F3A]/95 via-[#0B1F3A]/85 to-[#102B4C]/70" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#0B1F3A] via-transparent to-[#0B1F3A]/40" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0B1F3A]/90 via-[#0B1F3A]/58 via-45% to-[#0B1F3A]/15" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0B1F3A]/85 via-transparent to-[#0B1F3A]/20" />
         </div>
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-16 sm:pt-28 sm:pb-24 lg:pt-32 lg:pb-28">
